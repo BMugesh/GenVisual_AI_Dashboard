@@ -18,8 +18,10 @@ interface AIAnalysis {
 const EXAMPLE_PROMPTS = [
   "Create a simple electrical system with one power source, one circuit breaker, and one motor",
   "Create a simple electrical system with two power source, two circuit breaker, and four motor",
-  "Design a conveyor system with 3 motors, emergency stop, PLC and HMI",
-  "Generate a water treatment process flow diagram with 2 pumps and 2 valves",
+  "Design a substation with 2 power sources, 2 transformers, 4 circuit breakers, and 2 motors",
+  "Design a conveyor automation system with 3 motors, VFD drive, emergency stop, PLC and HMI",
+  "Generate a water treatment process flow diagram with 2 pumps, 2 solenoid valves, pressure sensors and PLC",
+  "Smart factory assembly line with 4 conveyor motors, 2 VFDs, emergency stop, PLC and HMI dashboard",
 ];
 
 const INDUSTRIES = [
